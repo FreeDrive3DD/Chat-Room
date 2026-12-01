@@ -1,2 +1,2 @@
-# david-ai2-core.github.io
-The worlds ’newest’ dumbest AI 
+# Free Chat Room
+create your own FREE chats for friends
